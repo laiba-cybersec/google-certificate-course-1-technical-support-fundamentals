@@ -33,3 +33,4 @@ IN this Assignment , I solved the challenge  grade assignment for the ** INTRODU
 MY all work
 ##Module : Hardware
 *[Course(1)Module-2-Hardware Notes or Assignment](course%20(1)module-2-hardware.md) 
+Note: Each module links to the next one at the bottom of this page*
